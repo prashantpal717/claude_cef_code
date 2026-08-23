@@ -1,0 +1,90 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "../../../SuperChargedAnalytics-context"
+    ],
+    "deny": [
+      "Read(./**/local.settings.json)",
+      "Read(./az_ai_search/local.settings.json)",
+      "Read(./data_ingestion/local.settings.json)",
+      "Read(./**/.env)",
+      "Read(./**/.env.*)",
+      "Read(./**/*.pem)",
+      "Read(./**/*.pfx)",
+      "Read(./**/*.key)",
+      "Read(./**/*.p12)",
+      "Read(./**/*.crt)",
+      "Read(./**/venv/**)",
+      "Read(./**/.venv/**)",
+      "Read(./**/site-packages/**)",
+      "Read(./**/__pycache__/**)",
+      "Read(./**/Supercharged_BE_Demo/**)",
+
+      "Edit(./**/local.settings.json)",
+      "Write(./**/local.settings.json)",
+      "Edit(./**/.gitignore)",
+      "Write(./**/.gitignore)",
+      "Edit(../../.gitignore)",
+      "Write(../../.gitignore)",
+      "Edit(./**/requirements.txt)",
+      "Write(./**/requirements.txt)",
+      "Edit(./**/host.json)",
+      "Write(./**/host.json)",
+      "Edit(./**/.funcignore)",
+      "Write(./**/.funcignore)",
+
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(git push origin main:*)",
+      "Bash(git reset --hard:*)",
+      "Bash(git rebase:*)",
+      "Bash(git commit --amend:*)",
+      "Bash(git clean:*)",
+      "Bash(git filter-branch:*)",
+      "Bash(git update-ref:*)",
+
+      "Bash(func azure:*)",
+      "Bash(az functionapp:*)",
+      "Bash(az webapp:*)",
+      "Bash(az deployment:*)",
+      "Bash(az storage:*)",
+      "Bash(az keyvault:*)",
+      "Bash(az repos pr create:*)",
+
+      "Bash(psql:*)",
+      "Bash(pg_dump:*)",
+      "Bash(pg_restore:*)",
+
+      "Bash(rm -rf:*)",
+      "Bash(pip install:*)",
+      "Bash(python -m pip install:*)",
+      "Bash(pip3 install:*)",
+      "Bash(npm install:*)",
+      "Bash(npm publish:*)",
+      "Bash(curl:*)",
+      "Bash(wget:*)",
+      "Bash(Invoke-WebRequest:*)"
+    ],
+    "allow": [
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git show:*)",
+      "Bash(git branch:*)",
+      "Bash(git rev-parse:*)",
+      "Bash(git check-ignore:*)",
+      "Bash(git ls-files:*)",
+      "Bash(git remote -v:*)",
+      "Bash(git blame:*)",
+      "Bash(git stash list:*)",
+
+      "Bash(func start:*)",
+      "Bash(func --version:*)",
+
+      "Bash(../../../SuperChargedAnalytics-context/.venv/Scripts/python -m pytest:*)",
+      "Bash(../../../SuperChargedAnalytics-context/.venv/Scripts/python -m pip install:*)",
+      "Bash(../../../SuperChargedAnalytics-context/.venv/Scripts/python -m pip list:*)",
+      "Bash(../../../SuperChargedAnalytics-context/.venv/Scripts/pytest:*)"
+    ]
+  }
+}

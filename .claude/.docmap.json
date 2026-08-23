@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "_comment": "Source globs are relative to the Claude Code PROJECT root (Supercharged_Code/SCA.Functions), not the git repo root. Globs enumerate real files: a bare **/*.py matches 7664 paths here because az_ai_search/venv/ is present in the working tree. Every 'sources' list is intentionally disjoint and mirrors the matching rule file's paths: frontmatter, so doc ownership and rule ownership cannot drift apart.",
+  "product_repo_head": "05d92e21248041a0f7f7a0a2befe86abcecfef4e",
+  "project_root": "Supercharged_Code/SCA.Functions",
+  "exclude_globs": [
+    "**/venv/**",
+    "**/.venv/**",
+    "**/site-packages/**",
+    "**/__pycache__/**",
+    "Supercharged_BE_Demo/**"
+  ],
+  "entries": [
+    {
+      "doc": "docs/architecture/modules/http-surface.md",
+      "sources": [
+        "az_ai_search/function_app.py",
+        "az_ai_search/endpoints/__init__.py",
+        "az_ai_search/endpoints/sca_api.py",
+        "az_ai_search/endpoints/delete_file.py"
+      ],
+      "last_synced_commit": "05d92e21248041a0f7f7a0a2befe86abcecfef4e",
+      "owner_rule": ".claude/rules/http-endpoints.md"
+    },
+    {
+      "doc": "docs/architecture/modules/rag-retrieval.md",
+      "sources": [
+        "az_ai_search/endpoints/index_search_multi_doc.py",
+        "az_ai_search/endpoints/index_search_faceted.py",
+        "az_ai_search/endpoints/highlight_file.py",
+        "az_ai_search/endpoints/highlight_file_cleanup.py"
+      ],
+      "last_synced_commit": "05d92e21248041a0f7f7a0a2befe86abcecfef4e",
+      "owner_rule": ".claude/rules/rag-search.md"
+    },
+    {
+      "doc": "docs/architecture/modules/ingestion.md",
+      "sources": [
+        "data_ingestion/function_app.py",
+        "data_ingestion/processes/__init__.py",
+        "data_ingestion/processes/ingestion_sharepoint_sync.py",
+        "data_ingestion/processes/ingestion_unstructured.py",
+        "data_ingestion/processes/ingestion_structured.py",
+        "data_ingestion/processes/delete_file.py",
+        "data_ingestion/utils/blob_processing.py",
+        "data_ingestion/utils/libreoffice.py",
+        "data_ingestion/utils/status_tracker.py"
+      ],
+      "last_synced_commit": "05d92e21248041a0f7f7a0a2befe86abcecfef4e",
+      "owner_rule": ".claude/rules/ingestion.md"
+    },
+    {
+      "doc": "docs/architecture/modules/metadata.md",
+      "sources": [
+        "az_ai_search/utils/metadata_validation.py",
+        "az_ai_search/utils/metadata_view.py",
+        "data_ingestion/processes/metadata_processing.py"
+      ],
+      "last_synced_commit": "05d92e21248041a0f7f7a0a2befe86abcecfef4e",
+      "owner_rule": ".claude/rules/metadata.md"
+    },
+    {
+      "doc": "docs/architecture/modules/data-layer.md",
+      "sources": [
+        "az_ai_search/endpoints/ddl.py",
+        "az_ai_search/endpoints/structure.py",
+        "az_ai_search/endpoints/talk_to_your_data.py",
+        "az_ai_search/endpoints/talk_to_your_data_csv.py",
+        "az_ai_search/endpoints/talk_to_your_data_csv_64.py",
+        "az_ai_search/utils/db_manager.py",
+        "az_ai_search/utils/db_processing.py",
+        "data_ingestion/utils/db_manager.py"
+      ],
+      "last_synced_commit": "05d92e21248041a0f7f7a0a2befe86abcecfef4e",
+      "owner_rule": ".claude/rules/data-layer.md"
+    },
+    {
+      "doc": "docs/architecture/modules/cross-cutting.md",
+      "sources": [
+        "az_ai_search/utils/common.py",
+        "az_ai_search/utils/constants.py",
+        "az_ai_search/utils/auth.py",
+        "data_ingestion/utils/common.py"
+      ],
+      "last_synced_commit": "05d92e21248041a0f7f7a0a2befe86abcecfef4e",
+      "owner_rule": ".claude/rules/cross-cutting.md"
+    },
+    {
+      "doc": "docs/architecture/modules/mde.md",
+      "sources": [
+        "data_ingestion/processes/MDE.py",
+        "az_ai_search/endpoints/mde.py"
+      ],
+      "last_synced_commit": "05d92e21248041a0f7f7a0a2befe86abcecfef4e",
+      "owner_rule": ".claude/rules/aux-pipelines.md"
+    },
+    {
+      "doc": "docs/architecture/modules/classification.md",
+      "sources": [
+        "data_ingestion/processes/classification.py",
+        "data_ingestion/processes/classification_taxonomy.py",
+        "data_ingestion/processes/classification_evaluation.py",
+        "data_ingestion/processes/classification_sharepoint_sync.py",
+        "data_ingestion/processes/classification_status_tracker.py",
+        "data_ingestion/processes/prompts.py"
+      ],
+      "last_synced_commit": "05d92e21248041a0f7f7a0a2befe86abcecfef4e",
+      "owner_rule": ".claude/rules/aux-pipelines.md"
+    },
+    {
+      "doc": "docs/architecture/modules/soda-validation.md",
+      "sources": [
+        "data_ingestion/processes/soda_validation.py"
+      ],
+      "last_synced_commit": "05d92e21248041a0f7f7a0a2befe86abcecfef4e",
+      "owner_rule": ".claude/rules/aux-pipelines.md"
+    },
+    {
+      "doc": "docs/architecture/data-flows.md",
+      "sources": [
+        "az_ai_search/function_app.py",
+        "az_ai_search/endpoints/index_search_multi_doc.py",
+        "az_ai_search/utils/metadata_view.py",
+        "data_ingestion/function_app.py",
+        "data_ingestion/processes/ingestion_unstructured.py",
+        "data_ingestion/processes/ingestion_structured.py",
+        "data_ingestion/processes/ingestion_sharepoint_sync.py",
+        "data_ingestion/processes/metadata_processing.py"
+      ],
+      "last_synced_commit": "05d92e21248041a0f7f7a0a2befe86abcecfef4e",
+      "owner_rule": null,
+      "_note": "Cross-cutting narrative doc. Deliberately overlaps module entries; it is a derived view, not a source owner."
+    },
+    {
+      "doc": "docs/architecture/external-dependencies.md",
+      "sources": [
+        "az_ai_search/requirements.txt",
+        "data_ingestion/requirements.txt",
+        "az_ai_search/host.json",
+        "data_ingestion/host.json",
+        "az_ai_search/utils/common.py",
+        "data_ingestion/utils/common.py",
+        "data_ingestion/utils/libreoffice.py"
+      ],
+      "last_synced_commit": "05d92e21248041a0f7f7a0a2befe86abcecfef4e",
+      "owner_rule": null
+    },
+    {
+      "doc": "docs/architecture/00-system-map.md",
+      "sources": [
+        "az_ai_search/host.json",
+        "data_ingestion/host.json",
+        "az_ai_search/requirements.txt",
+        "data_ingestion/requirements.txt",
+        "az_ai_search/function_app.py",
+        "data_ingestion/function_app.py"
+      ],
+      "last_synced_commit": "05d92e21248041a0f7f7a0a2befe86abcecfef4e",
+      "owner_rule": null
+    },
+    {
+      "doc": "ARCHITECTURE.md",
+      "sources": [
+        "az_ai_search/function_app.py",
+        "az_ai_search/endpoints/sca_api.py",
+        "data_ingestion/function_app.py",
+        "az_ai_search/utils/auth.py"
+      ],
+      "last_synced_commit": "05d92e21248041a0f7f7a0a2befe86abcecfef4e",
+      "owner_rule": null,
+      "_note": "Top-level map. Only needs review when the trust boundaries or the subsystem list change."
+    },
+    {
+      "doc": "docs/runbooks/using-the-story-workflow.md",
+      "sources": [
+        ".claude/skills/story/SKILL.md",
+        ".claude/skills/ship/SKILL.md",
+        "setup.ps1"
+      ],
+      "last_synced_commit": "05d92e21248041a0f7f7a0a2befe86abcecfef4e",
+      "owner_rule": null,
+      "_note": "Non-technical runbook. Sources are sidecar files, not product code: it drifts when the workflow changes, not when the backend does."
+    }
+  ]
+}
